@@ -1,0 +1,13 @@
+MUSE & FORM — FASHION SHOPPING APP
+
+1. Extract this ZIP file.
+2. Double-click "Start Muse and Form.bat". It opens the store in Chrome.
+3. Browse women, men, kids, beauty, shoes, accessories and home; search or filter products.
+4. Open a product for color and size choices, listing notes, fit guidance and sample ratings.
+5. Save favorites, manage your bag, and use the demo checkout. It will not charge or ship an order.
+6. Click "Install app" when it appears, then confirm Install in Chrome.
+
+Muse & Form is an independent fashion shopping demo inspired by contemporary
+high-street retailers. It is not connected to H&M, Zara, or any retailer. Product
+photos load from the internet. If needed, the launcher can extract the portable
+Node ZIP from Downloads when named node-v26.13.1-win-x64.zip.
